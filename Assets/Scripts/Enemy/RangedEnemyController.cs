@@ -1,8 +1,8 @@
 using UnityEngine;
 
 /// <summary>
-/// Inimigo ‡ dist‚ncia: mantÈm uma dist‚ncia preferida do player e atira projÈteis.
-/// N„o patrulha (fica parado atÈ detectar o player), mas isso poderia ser trocado
+/// Inimigo √† dist√¢ncia: mant√©m uma dist√¢ncia preferida do player e atira proj√©teis.
+/// N√£o patrulha (fica parado at√© detectar o player), mas isso poderia ser trocado
 /// facilmente sobrescrevendo Patrol().
 /// </summary>
 public class RangedEnemyController : EnemyController
@@ -37,7 +37,7 @@ public class RangedEnemyController : EnemyController
         float distance = GetDistanceToPlayer();
         float direction = player.position.x > transform.position.x ? 1f : -1f;
 
-        // Se estiver muito perto, recua para manter dist‚ncia de tiro.
+        // Se estiver muito perto, recua para manter dist√¢ncia de tiro.
         if (distance < preferredDistance)
             Move(-direction);
         else
@@ -53,6 +53,7 @@ public class RangedEnemyController : EnemyController
 
         attackTimer = attackCooldown;
 
+        PlaySound(attackSound);
         FireProjectile();
 
         //if (animator != null)
@@ -66,9 +67,13 @@ public class RangedEnemyController : EnemyController
 
         GameObject projectile = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
 
-        Vector3 direction = (player.position - firePoint.position).normalized;
+        Vector2 direction = ((Vector2)(player.position - firePoint.position)).normalized;
 
-        if (projectile.TryGetComponent(out Rigidbody projectileRb))
-            projectileRb.linearVelocity = direction * projectileSpeed;
+        // O proj√©til voa reto: sem gravidade da f√≠sica 2D.
+        if (projectile.TryGetComponent(out Rigidbody2D projectileBody))
+        {
+            projectileBody.gravityScale = 0f;
+            projectileBody.linearVelocity = direction * projectileSpeed;
+        }
     }
 }

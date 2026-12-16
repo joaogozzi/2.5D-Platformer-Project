@@ -8,6 +8,14 @@ public class PauseController : MonoBehaviour
     [Header("Scenes")]
     [SerializeField] private string mainMenuSceneName;
 
+    [Header("Settings")]
+    [Tooltip("Opcional: painel de opções (SettingsMenu) aberto pelo botão Settings.")]
+    [SerializeField] private SettingsMenu settingsMenu;
+
+    [Header("Audio")]
+    [SerializeField] private AudioClip pauseSound;
+    [SerializeField] private AudioClip resumeSound;
+
     public bool IsPaused { get; private set; }
 
     private void Start()
@@ -28,6 +36,9 @@ public class PauseController : MonoBehaviour
         IsPaused = true;
         Time.timeScale = 0f;
 
+        AudioManager.SetPaused(true);
+        AudioManager.PlayUI(pauseSound);
+
         if (pausePanel != null)
             pausePanel.SetActive(true);
     }
@@ -37,17 +48,32 @@ public class PauseController : MonoBehaviour
         IsPaused = false;
         Time.timeScale = 1f;
 
+        AudioManager.SetPaused(false);
+        AudioManager.PlayUI(resumeSound);
+
         if (pausePanel != null)
             pausePanel.SetActive(false);
+
+        if (settingsMenu != null)
+            settingsMenu.gameObject.SetActive(false);
+    }
+
+    // Ligue no OnClick do botão "Settings" do menu de pause.
+    public void OpenSettings()
+    {
+        if (settingsMenu != null)
+            settingsMenu.Open();
     }
 
     public void RestartLevel()
     {
+        AudioManager.SetPaused(false);
         SceneLoader.ReloadCurrentScene();
     }
 
     public void GoToMainMenu()
     {
+        AudioManager.SetPaused(false);
         SceneLoader.LoadScene(mainMenuSceneName);
     }
 

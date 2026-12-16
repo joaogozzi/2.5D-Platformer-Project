@@ -1,0 +1,579 @@
+fileFormatVersion: 2
+guid: ed4d88febf75fee44b862105dca67c57
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hero_idle_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d472f68185643844812aa9aa76b77b2
+      internalID: 1884338558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 3072
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b09c50ee34c87b429773904b5fea98d
+      internalID: -463925605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 3072
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff46b6aa48f31a44983c449ebf3a3576
+      internalID: -1179527583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 3072
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6420cf66e9fe2f740bc22eedd897a566
+      internalID: 2146080877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf650ad354dc91f47a07713f55be2aec
+      internalID: -273382076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c2b95aba74af14ea78d6ba57e65861
+      internalID: 742284653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56d93fa9b2e52fb4b921b38ddfef86ec
+      internalID: 321636024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ee1c3c47f33e04dacccec91009106a
+      internalID: 781206788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ac4d6fff5eeec4f9eb8cb505abc4a3
+      internalID: 289225822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdc70b93586e7b44c82be78c27020894
+      internalID: 520203224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c21d4776c2338c245b9c3e5348513ff2
+      internalID: -1038664155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5465db8ffdc89c4cac18e7e954128f4
+      internalID: 433200901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c086b4f89d0d0c4796e38089a25fcb6
+      internalID: 169780754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3144ae746a9797a4c86305f4caf31ae2
+      internalID: 813755761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58245fbf5ec7221459e2cc6bf5b22e82
+      internalID: 1773112338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec43a4662d5b75d40bd57e1e9ec0dcea
+      internalID: 1312219773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d063272c0a74e147bfa15d745a5f8e2
+      internalID: 747062626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4985e6d8d274f5b41956465f86ff62e7
+      internalID: 1169070812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a348479d32a16cc4e996052d8aaee113
+      internalID: -94538865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_idle_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bc58107477c8db40a6a481b299a7aca
+      internalID: -519556929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6bd2cabcbcd33e498378d9aa811bfc6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      hero_idle_sheet_0: 1884338558
+      hero_idle_sheet_1: -463925605
+      hero_idle_sheet_10: -1038664155
+      hero_idle_sheet_11: 433200901
+      hero_idle_sheet_12: 169780754
+      hero_idle_sheet_13: 813755761
+      hero_idle_sheet_14: 1773112338
+      hero_idle_sheet_15: 1312219773
+      hero_idle_sheet_16: 747062626
+      hero_idle_sheet_17: 1169070812
+      hero_idle_sheet_18: -94538865
+      hero_idle_sheet_19: -519556929
+      hero_idle_sheet_2: -1179527583
+      hero_idle_sheet_3: 2146080877
+      hero_idle_sheet_4: -273382076
+      hero_idle_sheet_5: 742284653
+      hero_idle_sheet_6: 321636024
+      hero_idle_sheet_7: 781206788
+      hero_idle_sheet_8: 289225822
+      hero_idle_sheet_9: 520203224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

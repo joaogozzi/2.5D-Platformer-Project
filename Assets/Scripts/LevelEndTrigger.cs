@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Collider))]
+[RequireComponent(typeof(Collider2D))]
 public class LevelEndTrigger : MonoBehaviour
 {
     [Header("Trigger")]
@@ -11,7 +11,7 @@ public class LevelEndTrigger : MonoBehaviour
 
     private bool hasTriggered;
 
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
         if (hasTriggered || !other.CompareTag(playerTag))
             return;

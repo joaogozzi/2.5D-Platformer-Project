@@ -1,0 +1,487 @@
+fileFormatVersion: 2
+guid: e719c276fcba1c34883352f7543177fb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94f7e0e22470a4641bd1c89d668aea37
+      internalID: -2034582636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca61a168c7862064db0fec9311442db9
+      internalID: -1966521656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57c3454062d052540aecaee0d3dd30ae
+      internalID: 546663794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02a7c5f8a3a12e840b9935f1e45323de
+      internalID: -1149621068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0154935c3c76df845bf73fdcd442d657
+      internalID: -1458053993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6539553583bedaa46ac208447adf9237
+      internalID: 78909007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89f7bc1034e0b664abc357bcc5d3c33e
+      internalID: -1054450147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32ea166f9298681448e3e518e0b0416d
+      internalID: 1325098980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0759b6c448067e54a9fd0adf18a1cd4c
+      internalID: -910258265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa811be8f8d441438a84e5a9199a9f5
+      internalID: 1593692330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f882bfc713a457d4faca236074e623be
+      internalID: 222826342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea3638f45b140242b4384f429ae0ff4
+      internalID: 1399337295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41f1c09329c7ebd4eb988343c0e0d36b
+      internalID: 1551569580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e8d451b26a1f54581aabf5946ed14b
+      internalID: -314138630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1740c738307dc643adeeb6c4ca04dfd
+      internalID: 1056613887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_walk_fast_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18f7c3d584954d247b39e1502adcd007
+      internalID: 1514722716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8d86ebeb72549b040a6b12fa529e4b6c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      hero_walk_fast_sheet_0: -2034582636
+      hero_walk_fast_sheet_1: -1966521656
+      hero_walk_fast_sheet_10: 222826342
+      hero_walk_fast_sheet_11: 1399337295
+      hero_walk_fast_sheet_12: 1551569580
+      hero_walk_fast_sheet_13: -314138630
+      hero_walk_fast_sheet_14: 1056613887
+      hero_walk_fast_sheet_15: 1514722716
+      hero_walk_fast_sheet_2: 546663794
+      hero_walk_fast_sheet_3: -1149621068
+      hero_walk_fast_sheet_4: -1458053993
+      hero_walk_fast_sheet_5: 78909007
+      hero_walk_fast_sheet_6: -1054450147
+      hero_walk_fast_sheet_7: 1325098980
+      hero_walk_fast_sheet_8: -910258265
+      hero_walk_fast_sheet_9: 1593692330
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

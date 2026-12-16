@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Collider))]
+[RequireComponent(typeof(Collider2D))]
 public class EnemyDetectionZone : MonoBehaviour
 {
     public enum ZoneType
@@ -19,7 +19,7 @@ public class EnemyDetectionZone : MonoBehaviour
             enemyController = GetComponentInParent<EnemyController>();
     }
 
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
         if (enemyController == null || !other.CompareTag(playerTag))
             return;
@@ -30,7 +30,7 @@ public class EnemyDetectionZone : MonoBehaviour
             enemyController.SetPlayerInAttackRange(true);
     }
 
-    private void OnTriggerExit(Collider other)
+    private void OnTriggerExit2D(Collider2D other)
     {
         if (enemyController == null || !other.CompareTag(playerTag))
             return;

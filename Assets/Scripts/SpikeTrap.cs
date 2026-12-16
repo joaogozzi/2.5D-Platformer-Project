@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Collider))]
+[RequireComponent(typeof(Collider2D))]
 public class SpikeTrap : MonoBehaviour
 {
     [Header("Damage")]
@@ -18,17 +18,17 @@ public class SpikeTrap : MonoBehaviour
             cooldownTimer -= Time.deltaTime;
     }
 
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
         TryDamage(other);
     }
 
-    private void OnTriggerStay(Collider other)
+    private void OnTriggerStay2D(Collider2D other)
     {
         TryDamage(other);
     }
 
-    private void TryDamage(Collider other)
+    private void TryDamage(Collider2D other)
     {
         if (cooldownTimer > 0f)
             return;

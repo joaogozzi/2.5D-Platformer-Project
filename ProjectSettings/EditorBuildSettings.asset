@@ -9,8 +9,8 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 8511e5a3a84a8ae43b14cf9467a6fd43
   - enabled: 1
-    path: Assets/Scenes/Demo_Scene.unity
-    guid: 24f879c4bb64f3c438983782eed908f7
+    path: Assets/Scenes/CardboardSpire.unity
+    guid: 4b81d9ef36c850a44822a99ecbd18462
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

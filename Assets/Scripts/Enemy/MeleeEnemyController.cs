@@ -63,6 +63,8 @@ public class MeleeEnemyController : EnemyController
 
         attackTimer = attackCooldown;
 
+        PlaySound(attackSound);
+
         if (player != null && player.TryGetComponent(out IDamageable playerHealth))
             playerHealth.TakeDamage(attackDamage);
 

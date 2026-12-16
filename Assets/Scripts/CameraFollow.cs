@@ -28,14 +28,27 @@ public class CameraFollow : MonoBehaviour
     private float currentLookAheadX;
     private float lastTargetX;
 
+    // Posição "limpa" da câmera (sem tremor). O CameraShake é somado por cima.
+    private Vector3 followPosition;
+    private bool hasFollowPosition;
+
     #endregion
 
     #region Unity Methods
 
     private void LateUpdate()
     {
+        if (!hasFollowPosition)
+        {
+            followPosition = transform.position;
+            hasFollowPosition = true;
+        }
+
         if (target == null)
+        {
+            transform.position = followPosition + CameraShake.Tick(Time.unscaledDeltaTime);
             return;
+        }
 
         UpdateLookAhead();
 
@@ -48,7 +61,9 @@ public class CameraFollow : MonoBehaviour
             desiredPosition.y = Mathf.Clamp(desiredPosition.y, minY, maxY);
         }
 
-        transform.position = Vector3.SmoothDamp(transform.position, desiredPosition, ref followVelocity, smoothTime);
+        followPosition = Vector3.SmoothDamp(followPosition, desiredPosition, ref followVelocity, smoothTime);
+
+        transform.position = followPosition + CameraShake.Tick(Time.unscaledDeltaTime);
     }
 
     #endregion

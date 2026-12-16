@@ -12,15 +12,15 @@ public static class SceneLoader
         }
 
         Time.timeScale = 1f;
+        AudioManager.SetPaused(false);
 
-        SceneManager.LoadScene(sceneName);
+        // Fade preto antes de trocar de cena (ver ScreenFader).
+        ScreenFader.FadeAndLoad(sceneName);
     }
 
     public static void ReloadCurrentScene()
     {
-        Time.timeScale = 1f;
-
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        LoadScene(SceneManager.GetActiveScene().name);
     }
 
     public static void QuitGame()

@@ -1,0 +1,499 @@
+fileFormatVersion: 2
+guid: 8f023f85ac9992d4897692d3040a5a6e
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 474ed0691243ca44d8df88e20640dc57
+      internalID: 1173260284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f12805fd9e5c543ba73081244b51d9
+      internalID: -505191158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd373f3e577bd1438257ed86b10da1a
+      internalID: 53285363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 2304
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af7464a447370c040a1074b3afe2d85d
+      internalID: -1232009172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23209d4336f1bb2408636a555451c7b8
+      internalID: 645726228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e684be5ef4349548898bb9bcf90cea1
+      internalID: 1326981442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cafb0cb391a745429923690783227bc
+      internalID: -1669095918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1536
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e89f1b3d084103d49afe188bdb368255
+      internalID: -334348906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee3b4fa40dba65b429c94893c28bdd1b
+      internalID: -1910200384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6614d6bd0abadf144bf18a03c1008f31
+      internalID: -1531383674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cc387652aee59d4b89fa4f4562ba441
+      internalID: 392404788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 768
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ca7e790c093f44f9d01d51ca8605f9
+      internalID: 680026076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c0da1bde784c0c459c5b37fe459b907
+      internalID: -1977425791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9dd2dc59061a5842bd53b179d17ef8e
+      internalID: 1333508921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a37158c9b5b36a47ac07139803f7236
+      internalID: 525872079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_double_jump_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 0
+        width: 608
+        height: 768
+      alignment: 9
+      pivot: {x: 0.459, y: 0.427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bdb1270f1b7d604a876eaa06543a22b
+      internalID: 59357869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 463038c6f940b1b4c8fc43aeab16af4e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      hero_double_jump_sheet_0: 1173260284
+      hero_double_jump_sheet_1: -505191158
+      hero_double_jump_sheet_10: -1669095918
+      hero_double_jump_sheet_11: 1247815600
+      hero_double_jump_sheet_12: -334348906
+      hero_double_jump_sheet_13: 464137863
+      hero_double_jump_sheet_14: -1910200384
+      hero_double_jump_sheet_15: -871674153
+      hero_double_jump_sheet_16: -1531383674
+      hero_double_jump_sheet_17: -481175147
+      hero_double_jump_sheet_18: -1915367803
+      hero_double_jump_sheet_19: 392404788
+      hero_double_jump_sheet_2: 53285363
+      hero_double_jump_sheet_20: -1207373500
+      hero_double_jump_sheet_21: 680026076
+      hero_double_jump_sheet_22: -1881915507
+      hero_double_jump_sheet_23: -1977425791
+      hero_double_jump_sheet_24: 336269476
+      hero_double_jump_sheet_25: 1333508921
+      hero_double_jump_sheet_26: 525872079
+      hero_double_jump_sheet_27: 59357869
+      hero_double_jump_sheet_3: -1232009172
+      hero_double_jump_sheet_4: 306479370
+      hero_double_jump_sheet_5: 645726228
+      hero_double_jump_sheet_6: 1697052478
+      hero_double_jump_sheet_7: -64765092
+      hero_double_jump_sheet_8: 1326981442
+      hero_double_jump_sheet_9: -921901553
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

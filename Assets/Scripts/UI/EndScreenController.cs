@@ -14,9 +14,4 @@ public class EndScreenController : MonoBehaviour
     {
         SceneLoader.LoadScene(mainMenuSceneName);
     }
-
-    public void Quit()
-    {
-        SceneLoader.QuitGame();
-    }
 }
